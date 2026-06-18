@@ -1,0 +1,111 @@
+<div align="center">
+
+# Enmanuel Azuaje
+
+**`Senior Data Analyst · BI Developer · Data Engineer`**
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=3FE0C5&center=true&vCenter=true&width=600&lines=Power+BI+%7C+DAX+%7C+SQL+%7C+Python;From+the+bridge+of+a+ship+to+the+helm+of+data.;Building+dashboards+that+drive+real+decisions.;Barranquilla%2C+Colombia+%E2%80%94+Remote-first.)](https://git.io/typing-svg)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-enmanuelazuaje.github.io-3FE0C5?style=for-the-badge&logo=github&logoColor=white)](https://enmanuelazuaje.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Enmanuel_Azuaje-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enmanuel-azuaje-515a87307)
+[![Email](https://img.shields.io/badge/Email-enmanuelacepeda%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:enmanuelacepeda@gmail.com)
+
+</div>
+
+---
+
+## About
+
+I spent **5 years navigating the Caribbean as a merchant marine officer** — where a misread gauge had real consequences. That training in precision, pressure, and trusting the numbers is exactly what I brought into data.
+
+Today I'm a **Senior Data Analyst and BI Developer** with **4+ years** building reporting that organizations actually run on. I own the pipeline end-to-end: from raw source tables to production dashboards to the meeting where the decision gets made.
+
+- 🏢 **Senior Data Analyst** at **Allied Global** · May 2022 – Present
+- 📍 **Barranquilla, Colombia** — available for remote roles across U.S. & European time zones
+- 🌐 **Trilingual**: Spanish (native) · English (C2) · Italian (C1)
+- 🎯 Open to: BI Developer · Data Analyst · Analytics Engineer roles
+
+---
+
+## Tech Stack
+
+**BI & Reporting**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Data Modeling](https://img.shields.io/badge/Data_Modeling-Star_Schema-3FE0C5?style=flat-square)
+![KPI Dashboards](https://img.shields.io/badge/KPI_Dashboards-Executive_Level-62A8D6?style=flat-square)
+
+**Data & Querying**
+
+![SQL](https://img.shields.io/badge/SQL-Advanced-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-pandas_%7C_numpy-3776AB?style=flat-square&logo=python&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-Pipeline_Design-E9D7AC?style=flat-square)
+![Window Functions](https://img.shields.io/badge/CTEs-Window_Functions-88A8B2?style=flat-square)
+
+**Dev & Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=flat-square&logo=jira&logoColor=white)
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Enmanuelazuaje&show_icons=true&theme=dark&bg_color=08161F&title_color=3FE0C5&icon_color=62A8D6&text_color=EAF4F2&border_color=1B5267&hide_border=false&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enmanuelazuaje&layout=compact&theme=dark&bg_color=08161F&title_color=3FE0C5&text_color=EAF4F2&border_color=1B5267&hide_border=false" />
+
+</div>
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Enmanuelazuaje&theme=dark&background=08161F&border=1B5267&ring=3FE0C5&fire=62A8D6&currStreakLabel=EAF4F2&sideLabels=88A8B2&dates=88A8B2)
+
+</div>
+
+---
+
+## Featured Projects
+
+> All 13 builds run **zero-dependency** — pure HTML, CSS and JavaScript. No frameworks, no build step.
+
+| Project | What it is | Stack |
+|---------|-----------|-------|
+| [**Port Analytics Dashboard**](https://enmanuelazuaje.github.io/dashboard.html) | Interactive maritime-logistics BI dashboard — KPI cards, animated SVG charts, filters, sortable table | `JS` `SVG` `CSS` |
+| [**Querio — SQL Console**](https://enmanuelazuaje.github.io/querio.html) | A SQL engine written from scratch running entirely in the browser: SELECT · WHERE · GROUP BY · aggregates · ORDER BY | `JS` `Parser` |
+| [**Insight — k-Means**](https://enmanuelazuaje.github.io/insight.html) | Interactive ML visualizer — place points, step through k-means, watch centroids converge | `JS` `Canvas` `ML` |
+| [**Orbital — Data Globe**](https://enmanuelazuaje.github.io/orbital.html) | 3D rotating network globe with hand-written perspective projection — drag, zoom, mission-control HUD | `Canvas` `3D math` |
+| [**Nexus — Telemetry Deck**](https://enmanuelazuaje.github.io/nexus.html) | Live sci-fi HUD: oscilloscope, radar sweep, subsystem gauges, streaming event log | `Canvas` `Animation` |
+| [**Relay — API Explorer**](https://enmanuelazuaje.github.io/relay.html) | REST API explorer against a mock backend — endpoints, methods, JSON responses with syntax highlighting | `JS` `REST` |
+| [**Arcade — Brick Breaker**](https://enmanuelazuaje.github.io/arcade.html) | Fully playable neon brick-breaker: paddle physics, particles, levels, lives — mouse, keyboard & touch | `Canvas` `Game loop` |
+| [**Currents — Flow Field**](https://enmanuelazuaje.github.io/flow.html) | Generative art: thousands of particles through a Perlin-style noise field, reacts to cursor | `Canvas` `Noise` |
+| [**Lumen — Design System**](https://enmanuelazuaje.github.io/lumen.html) | Live design system: color tokens, type scale, component library — light/dark theming via CSS custom properties | `CSS` `Design` |
+| [**Nimbus — SaaS Landing**](https://enmanuelazuaje.github.io/nimbus.html) | Polished product landing page with animated hero, pricing tiers and chart reveal | `HTML` `CSS` |
+| [**Forja — Gym Coach**](https://enmanuelazuaje.github.io/forja.html) | Interactive coach: body map SVG → exercises → form cues → rest timer | `JS` `SVG` `UX` |
+| [**Kinetic — Motion Study**](https://enmanuelazuaje.github.io/kinetic.html) | Motion playground: kinetic typography, scroll reveals, easing lab, cursor micro-interactions | `CSS` `JS` |
+
+---
+
+## Experience
+
+```
+Senior Data Analyst      Allied Global           May 2022 – Present
+Data Analyst & Instructor  CEVAZ               Feb 2020 – Apr 2022
+Merchant Marine Officer  PDVSA                  Sep 2015 – Mar 2020
+```
+
+---
+
+<div align="center">
+
+*"I read instruments for a living. Now the instruments are data."*
+
+**[→ See the full portfolio](https://enmanuelazuaje.github.io/)**
+
+</div>
