@@ -43,6 +43,8 @@ Today I'm a **Senior Data Analyst and BI Developer** with **4+ years** building 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Power Query M](https://img.shields.io/badge/Power_Query_M-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 **Frameworks & Data Platforms**
 
@@ -56,6 +58,19 @@ Today I'm a **Senior Data Analyst and BI Developer** with **4+ years** building 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Cloud, AI & Security**
+
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=flat-square&logo=delta&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![CodeQL](https://img.shields.io/badge/CodeQL-2F3F4F?style=flat-square&logo=github&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-Detection_Rules-C8102E?style=flat-square)
 
 **BI & Reporting**
 
@@ -99,20 +114,27 @@ Today I'm a **Senior Data Analyst and BI Developer** with **4+ years** building 
 
 ---
 
-## Engineering Projects — 8 languages, tested on every push
+## Engineering Projects — data, cloud, AI & security, tested on every push
 
-[![Engineering projects CI](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml)
+[![Engineering projects CI](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml) [![Data, Cloud, AI & Security CI](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/platform_ci.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/platform_ci.yml) [![CodeQL](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/codeql.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/codeql.yml)
 
 | Project | Language | What it solves |
 |---------|----------|----------------|
 | [**Data Quality Validator**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/java-data-quality-validator) | `Java` | Rule-based CSV checks before data reaches a dashboard |
 | [**KPI Toolkit**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/typescript-kpi-toolkit) | `TypeScript` | Typed growth, CAGR, margin, percentile and GROUP BY functions |
-| [**Log Aggregator**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/go-log-aggregator) | `Go` | Concurrent log analysis: p95 latency, error rate, top endpoints |
+| [**Log Aggregator**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/go-log-aggregator) | `Go` `Docker` | Concurrent log analysis: p95 latency, error rate, top endpoints |
 | [**Anomaly Detector**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/cpp-anomaly-detector) | `C++` | Spikes and drops in business metrics, O(1) rolling stats |
 | [**Financial KPIs**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/csharp-financial-kpis) | `C#` | P&L, EBITDA, budget variance, cash runway, NPV, IRR |
 | [**Sales Statistics**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/r-sales-statistics) | `R` | Marketing ROI regression, t-test, ANOVA |
 | [**Demand Forecast**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/kotlin-demand-forecast) | `Kotlin` | Holt forecasting with auto-tuning and backtest |
 | [**Automation Scripts**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/automation-scripts) | `Bash` `PowerShell` | One-command test runner and CSV profiler |
+| [**Medallion Pipeline**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/databricks-medallion-pipeline) | `Databricks` `PySpark` `Delta` | Orders pipeline bronze → silver → gold |
+| [**Serverless ETL**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/gcp-serverless-etl) | `GCP` `Cloud Functions` `BigQuery` `Terraform` | CSV upload → validated rows in BigQuery |
+| [**Data Cleaning Toolkit**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/power-query-data-cleaning) | `Power Query (M)` | Clean messy Excel / Power BI exports |
+| [**Marketing Dashboard Model**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/looker-studio-marketing) | `Looker Studio` `BigQuery SQL` | GA4 marketing dashboard data model |
+| [**Text-to-SQL Assistant**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/ai-text-to-sql) | `Python` `Claude API` | Ask the database in plain English or Spanish |
+| [**Threat Detector**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/security-threat-detector) | `Python` `Cybersecurity` | Detect attacks in auth & firewall logs |
+| [**Secret Scanner**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/rust-secret-scanner) | `Rust` `Cybersecurity` | Catch leaked keys before they go public |
 
 ---
 
