@@ -99,6 +99,23 @@ Today I'm a **Senior Data Analyst and BI Developer** with **4+ years** building 
 
 ---
 
+## Engineering Projects — 8 languages, tested on every push
+
+[![Engineering projects CI](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml)
+
+| Project | Language | What it solves |
+|---------|----------|----------------|
+| [**Data Quality Validator**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/java-data-quality-validator) | `Java` | Rule-based CSV checks before data reaches a dashboard |
+| [**KPI Toolkit**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/typescript-kpi-toolkit) | `TypeScript` | Typed growth, CAGR, margin, percentile and GROUP BY functions |
+| [**Log Aggregator**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/go-log-aggregator) | `Go` | Concurrent log analysis: p95 latency, error rate, top endpoints |
+| [**Anomaly Detector**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/cpp-anomaly-detector) | `C++` | Spikes and drops in business metrics, O(1) rolling stats |
+| [**Financial KPIs**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/csharp-financial-kpis) | `C#` | P&L, EBITDA, budget variance, cash runway, NPV, IRR |
+| [**Sales Statistics**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/r-sales-statistics) | `R` | Marketing ROI regression, t-test, ANOVA |
+| [**Demand Forecast**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/kotlin-demand-forecast) | `Kotlin` | Holt forecasting with auto-tuning and backtest |
+| [**Automation Scripts**](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/tree/main/engineering-projects/automation-scripts) | `Bash` `PowerShell` | One-command test runner and CSV profiler |
+
+---
+
 ## Featured Projects
 
 > All 13 builds run **zero-dependency** — pure HTML, CSS and JavaScript. No frameworks, no build step.
